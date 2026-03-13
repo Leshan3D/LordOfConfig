@@ -1,4 +1,4 @@
-# LordOfConfig
+# Microsoft Entra ID and M365 Monitoring
 
 This repository documents my journey into Microsoft Entra ID and Microsoft 365 security investigations.  
 It captures:
